@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f0c29"/>
+      <stop offset="0.55" stop-color="#1a1740"/>
+      <stop offset="1" stop-color="#0b1b2e"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7c3aed"><animate attributeName="stop-color" values="#7c3aed;#00d4ff;#7c3aed" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#00d4ff"><animate attributeName="stop-color" values="#00d4ff;#7c3aed;#00d4ff" dur="6s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.15" cy="0.2" r="0.5"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.35"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2" cx="0.9" cy="0.9" r="0.5"><stop offset="0" stop-color="#00d4ff" stop-opacity="0.28"/><stop offset="1" stop-color="#00d4ff" stop-opacity="0"/></radialGradient>
+    <style>
+      text { font-family: 'Fira Code', 'SF Mono', Menlo, Consolas, monospace; font-size: 17px; }
+      .prompt { fill: #00d4ff; }
+      .cmd { fill: #e2e8f0; }
+      .arrow { fill: #7c3aed; }
+      .out { fill: #cbd5e1; }
+      .hl { fill: #a78bfa; font-weight: 600; }
+      .ok { fill: #4ade80; }
+      .ttl { fill: #94a3b8; font-size: 13px; }
+      .l { opacity: 0; animation: show 14s infinite; }
+      .l1 { animation-delay: 0.3s } .l2 { animation-delay: 1.2s } .l3 { animation-delay: 2.0s }
+      .l4 { animation-delay: 2.8s } .l5 { animation-delay: 3.6s } .l6 { animation-delay: 4.8s }
+      .l7 { animation-delay: 5.6s } .l8 { animation-delay: 6.4s }
+      @keyframes show {
+        0% { opacity: 0; transform: translateX(-8px); }
+        4%, 88% { opacity: 1; transform: translateX(0); }
+        96%, 100% { opacity: 0; transform: translateX(0); }
+      }
+      .cursor { animation: blink 1s steps(1) infinite; fill: #00d4ff; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .orb { animation: float 7s ease-in-out infinite; }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="336" rx="18" fill="url(#bg)" stroke="url(#border)" stroke-width="2"/>
+  <rect x="2" y="2" width="896" height="336" rx="18" fill="url(#glow1)"/>
+  <rect x="2" y="2" width="896" height="336" rx="18" fill="url(#glow2)"/>
+
+  <circle class="orb" cx="800" cy="95" r="34" fill="#7c3aed" opacity="0.18"/>
+  <circle class="orb" cx="840" cy="250" r="20" fill="#00d4ff" opacity="0.18" style="animation-delay:-3s"/>
+
+  <circle cx="30" cy="30" r="7" fill="#ff5f56"/><circle cx="52" cy="30" r="7" fill="#ffbd2e"/><circle cx="74" cy="30" r="7" fill="#27c93f"/>
+  <text class="ttl" x="450" y="35" text-anchor="middle">nakul@mumbai: ~/about</text>
+  <line x1="2" y1="54" x2="898" y2="54" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <g class="l l1"><text x="36" y="92"><tspan class="prompt">nakul@mumbai</tspan><tspan class="cmd">:~$ whoami</tspan></text></g>
+  <g class="l l2"><text x="36" y="124"><tspan class="arrow">❯ </tspan><tspan class="hl">B.Tech IT</tspan><tspan class="out"> · Honors in DevOps · DJSCE · CGPA 9.215</tspan></text></g>
+  <g class="l l3"><text x="36" y="156"><tspan class="arrow">❯ </tspan><tspan class="out">Backend by habit, ML by curiosity</tspan></text></g>
+
+  <g class="l l4"><text x="36" y="196"><tspan class="prompt">nakul@mumbai</tspan><tspan class="cmd">:~$ cat stack.txt</tspan></text></g>
+  <g class="l l5"><text x="36" y="228"><tspan class="arrow">❯ </tspan><tspan class="hl">backend </tspan><tspan class="out">Java · Spring Boot · Kafka · Redis · FastAPI</tspan></text></g>
+  <g class="l l6"><text x="36" y="258"><tspan class="arrow">❯ </tspan><tspan class="hl">vision  </tspan><tspan class="out">PyTorch · YOLO · SINet-V2 · OpenCV</tspan></text></g>
+  <g class="l l7"><text x="36" y="288"><tspan class="arrow">❯ </tspan><tspan class="hl">devops  </tspan><tspan class="out">Docker · Jenkins · CI/CD · Prometheus</tspan></text></g>
+
+  <g class="l l8"><text x="36" y="322"><tspan class="prompt">nakul@mumbai</tspan><tspan class="cmd">:~$ </tspan><tspan class="ok">open-to --internships --collabs</tspan></text></g>
+  <rect class="cursor" x="520" y="308" width="10" height="18"/>
+</svg>

@@ -19,28 +19,17 @@
 
 ## 👨‍💻 About Me
 
-I build **resilient backends** and **vision systems that work outside the lab**. Backend by habit, ML by curiosity.
+<div align="center">
+  <img src="assets/about.svg" alt="About Nakul" width="100%"/>
+</div>
 
-```text
-nakul@mumbai:~$ whoami
-> B.Tech IT (Honors in DevOps) @ DJSCE
-> Java · Spring Boot · Kafka · Redis  →  event-driven backends
-> PyTorch · YOLO · OpenCV             →  computer vision
-> Docker · Jenkins · CI/CD            →  ship it, monitor it
-nakul@mumbai:~$ status --open-to
-> internships · collaborations
-```
+<br/>
 
 ### 🏆 Hackathon Wins
-<div align="center">
 
-| 🏅 | Event | Result |
-|:--:|---|---|
-| 🥉 | **Elevate 1.0 Hackathon**, organized by DJS NSDC | 2nd Runner-Up · 900+ teams |
-| 🥈 | **RSET Trigon 2.0 – Doomsday Data Hackathon**, organized by Rajasthani Sammelan Education Trust (RSET) | 2nd Position |
-| 🥈 | **Project Presentation**, DJS ISME | 2nd Position |
-
-</div>
+- 🥉 **2nd Runner-Up**, Elevate 1.0 Hackathon, organized by DJS NSDC (900+ teams)
+- 🥈 **2nd Position**, RSET Trigon 2.0 – Doomsday Data Hackathon, organized by Rajasthani Sammelan Education Trust (RSET)
+- 🥈 **2nd Position**, Project Presentation, DJS ISME
 
 <br/>
 
