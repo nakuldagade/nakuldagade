@@ -20,7 +20,7 @@
       .hl { fill: #a78bfa; font-weight: 600; }
       .ok { fill: #4ade80; }
       .ttl { fill: #94a3b8; font-size: 13px; }
-      .l { opacity: 0; animation: show 14s infinite; }
+      .l { animation: show 14s infinite backwards; }
       .l1 { animation-delay: 0.3s } .l2 { animation-delay: 1.2s } .l3 { animation-delay: 2.0s }
       .l4 { animation-delay: 2.8s } .l5 { animation-delay: 3.6s } .l6 { animation-delay: 4.8s }
       .l7 { animation-delay: 5.6s } .l8 { animation-delay: 6.4s }
