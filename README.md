@@ -59,7 +59,7 @@
 ## 🚀 Featured Projects
 
 <details open>
-<summary><b>👁 CamoVisionX: Camouflaged Human & Weapon Detection</b></summary>
+<summary><h3>👁 CamoVisionX: Camouflaged Human & Weapon Detection</h3></summary>
 <br/>
 
 Multi-stage surveillance pipeline that finds **camouflaged humans (ghillie suits)** and **concealed weapons**. Combines YOLOv8m unified detection, SINet-V2 camouflage segmentation with refinement, and a confidence-fusion layer exported to **ONNX**.
@@ -81,7 +81,7 @@ Fusion rule labels each person **Confirmed** or **Uncertain**.
 </details>
 
 <details open>
-<summary><b>🛡 FraudGuard: Real-Time Fraud Detection Platform</b></summary>
+<summary><h3>🛡 FraudGuard: Real-Time Fraud Detection Platform</h3></summary>
 <br/>
 
 Event-driven platform on **Spring Boot + Kafka (4 topics)** with the **transactional outbox pattern**, idempotent producers, exponential-backoff retries and a dead-letter queue.
@@ -98,7 +98,7 @@ Event-driven platform on **Spring Boot + Kafka (4 topics)** with the **transacti
 </details>
 
 <details open>
-<summary><b>🏸 RallyOS: Racket-Sports Analytics Platform</b></summary>
+<summary><h3>🏸 RallyOS: Racket-Sports Analytics Platform</h3></summary>
 <br/>
 
 Turns **one smartphone video** into match records across **6 sports**, with no training required.
@@ -117,7 +117,7 @@ Turns **one smartphone video** into match records across **6 sports**, with no t
 </details>
 
 <details>
-<summary><b>💸 ExpenseFlow: Reimbursement Management</b></summary>
+<summary><h3>💸 ExpenseFlow: Reimbursement Management</h3></summary>
 <br/>
 
 3-role (Admin / Manager / Employee) platform with a configurable approval engine: sequential or parallel approvers, required approvers and a minimum-approval percentage. JWT + BCrypt, RBAC, full approval history, OCR receipt pre-fill (Tesseract.js), live currency conversion, CSV export, 7 JUnit tests.
