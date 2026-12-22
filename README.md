@@ -47,4 +47,4 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nakuldagade&layout=compact&theme=transparent)
 
 ## Connect
-[LinkedIn](https://www.linkedin.com/in/) · [nakuldagade146@gmail.com](mailto:nakuldagade146@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nakul-dagade-6b5b68344) · [nakuldagade146@gmail.com](mailto:nakuldagade146@gmail.com)
