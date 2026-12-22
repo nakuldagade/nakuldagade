@@ -76,7 +76,7 @@ Fusion rule labels each person **Confirmed** or **Uncertain**.
 
 ![YOLOv8](https://img.shields.io/badge/-YOLOv8-00FFFF?style=flat-square) ![SINet-V2](https://img.shields.io/badge/-SINet--V2-7c3aed?style=flat-square) ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![ONNX](https://img.shields.io/badge/-ONNX-005CED?style=flat-square)
 
-🔗 [Repository](https://github.com/nakuldagade/CamoVisionX)
+🔗 [Repository](https://github.com/nakuldagade/CAMOVISION-X)
 
 </details>
 
@@ -124,7 +124,7 @@ Turns **one smartphone video** into match records across **6 sports**, with no t
 
 ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-🔗 [Repository](https://github.com/nakuldagade/ExpenseFlow)
+🔗 [Repository](https://github.com/nakuldagade/ExpenseFlow-Reimbursement_Management)
 
 </details>
 
