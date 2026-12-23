@@ -139,13 +139,11 @@ Turns **one smartphone video** into match records across **6 sports**, with no t
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nakuldagade&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nakuldagade&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://ghchart.rshah.org/7c3aed/nakuldagade" alt="Contribution graph" width="95%"/>
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=nakuldagade&theme=tokyonight&no-frame=true&row=1&column=7" />
-
-<br/><br/>
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nakuldagade/nakuldagade/output/github-snake-dark.svg" />
