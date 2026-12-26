@@ -9,7 +9,7 @@
 <br/><br/>
 
 <img src="https://img.shields.io/badge/DJSCE-Mumbai-7c3aed?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CGPA-9.215-00d4ff?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CGPA-9.282-00d4ff?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Hackathons-3x%20Winner-f59e0b?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Open%20to-Internships-22c55e?style=for-the-badge" />
 
