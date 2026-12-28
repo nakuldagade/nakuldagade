@@ -3,13 +3,13 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,40:302b63,70:00d4ff,100:7c3aed&height=260&section=header&text=NAKUL%20DAGADE&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Backend%20Engineer%20%C2%B7%20Computer%20Vision%20%C2%B7%20DevOps&descAlignY=60&descSize=20" width="100%"/>
 
 <a href="https://github.com/nakuldagade">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=00D4FF&center=true&vCenter=true&width=720&height=45&lines=Event-driven+systems+with+Spring+Boot+%26+Kafka+%E2%9A%A1;Seeing+through+camouflage+with+YOLOv8+%2B+SINet-V2+%F0%9F%91%81;Racket-sports+analytics+from+a+single+phone+%F0%9F%8F%B8;3x+Hackathon+Winner+%F0%9F%8F%86;B.Tech+IT+%E2%80%A2+Honors+in+DevOps+%E2%80%A2+CGPA+9.215" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=00D4FF&center=true&vCenter=true&width=720&height=45&lines=Event-driven+systems+with+Spring+Boot+%26+Kafka+%E2%9A%A1;Seeing+through+camouflage+with+YOLOv8+%2B+SINet-V2+%F0%9F%91%81;Racket-sports+analytics+from+a+single+phone+%F0%9F%8F%B8;3x+Hackathon+Winner+%F0%9F%8F%86;B.Tech+IT+%E2%80%A2+Honors+in+DevOps+%E2%80%A2+CGPA+9.28" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/DJSCE-Mumbai-7c3aed?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CGPA-9.282-00d4ff?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CGPA-9.28-00d4ff?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Hackathons-3x%20Winner-f59e0b?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Open%20to-Internships-22c55e?style=for-the-badge" />
 

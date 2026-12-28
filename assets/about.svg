@@ -48,7 +48,7 @@
   <line x1="2" y1="54" x2="898" y2="54" stroke="#ffffff" stroke-opacity="0.08"/>
 
   <g class="l l1"><text x="36" y="92"><tspan class="prompt">nakul@mumbai</tspan><tspan class="cmd">:~$ whoami</tspan></text></g>
-  <g class="l l2"><text x="36" y="124"><tspan class="arrow">❯ </tspan><tspan class="hl">B.Tech IT</tspan><tspan class="out"> · Honors in DevOps · DJSCE · CGPA 9.215</tspan></text></g>
+  <g class="l l2"><text x="36" y="124"><tspan class="arrow">❯ </tspan><tspan class="hl">B.Tech IT</tspan><tspan class="out"> · Honors in DevOps · DJSCE · CGPA 9.28</tspan></text></g>
   <g class="l l3"><text x="36" y="156"><tspan class="arrow">❯ </tspan><tspan class="out">Backend by habit, ML by curiosity</tspan></text></g>
 
   <g class="l l4"><text x="36" y="196"><tspan class="prompt">nakul@mumbai</tspan><tspan class="cmd">:~$ cat stack.txt</tspan></text></g>
